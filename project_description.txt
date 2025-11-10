@@ -1,0 +1,32 @@
+Project Title: CrewAI-Powered-Data-Visualization-Assistant
+
+Description:
+CrewAI-Powered-Data-Visualization-Assistant is an intelligent chart-generation system that enables users to upload CSV file and create visual insights from CSV data using natural language. The system is built using CrewAI and Streamlit, combining the reasoning ability of large language models with the data visualization power of Matplotlib and Pandas.
+
+This project allows users to upload any CSV file and simply describe the chart they want — for example, “generate a pie chart based on pizza_category and total_price.”  
+The system automatically identifies numeric and categorical columns, understands the query, and generates the requested chart.
+
+It currently supports pie chart generation, bar charts, line charts, histograms, and time-series visualizations**.
+
+The AI workflow is orchestrated using CrewAI, where specialized agents collaborate to interpret user intent and execute visualizations.  
+
+Key Components:
+1. **Data Visualizer Agent** – A CrewAI agent responsible for interpreting the user’s query, identifying the right fields, and invoking the appropriate chart-generation tool.
+2. **Chart Generator Tool** – A Matplotlib-powered tool that creates pie charts based on the user’s chosen categorical and numeric fields. Future updates will include bar, line, and area charts.
+
+Core Features:
+- CSV upload and auto field detection (numeric, categorical, date)
+- AI-driven natural language chart generation
+- Matplotlib-based automated visualization
+- Modular design for multiple chart types
+- Streamlit interactive front-end
+
+Tech Stack:
+- Python
+- CrewAI
+- Streamlit
+- Pandas
+- Matplotlib
+
+Outcome:
+This project demonstrates how CrewAI can bridge the gap between natural language understanding and analytical visualization. It is ideal for analysts, business users, or non-technical professionals who want to interact with data intuitively through conversational queries.
