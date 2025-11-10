@@ -3,5 +3,5 @@
 *.pyc
 .instruct_model/*.safetensors
 .peft_instruct_model/*.safetensors
-
+.env/
 
